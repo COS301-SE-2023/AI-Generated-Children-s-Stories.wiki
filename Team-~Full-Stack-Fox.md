@@ -1,12 +1,12 @@
 # Contents
-* Contact
-* Members
+* [Contact](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/wiki/Team-~Full-Stack-Fox#contact)
+* [Members](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/wiki/Team-~Full-Stack-Fox#members)
     - Oliver Welsh
     - Latasha Friend
     - Ayaaz Street
     - Mekhail Muller
     - Thomas Isebeck
-* Stakeholders
+* [Stakeholders](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/wiki/Team-~Full-Stack-Fox#stakeholders)
 
 
 # Contact
