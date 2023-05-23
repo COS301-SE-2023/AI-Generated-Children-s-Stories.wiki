@@ -18,7 +18,7 @@
 ## Oliver Welsh
 ### u21432962
 
-<img src="https://drive.google.com/uc?export=view&id=1PQ0zchApUt5lADXPFiPEhiRElN8dUYnV" width="10"/>
+<img src="https://user-images.githubusercontent.com/104761039/240231568-a3cb3baa-2fd9-47c2-8855-dffa90669c56.jpeg" width="300"/>
 
  **Project Manager**
 
@@ -55,7 +55,7 @@ I am committed to continuing my professional development and staying up to date 
 ## Ayaaz street
 ### u20427248
 
- <img src="https://drive.google.com/uc?export=view&id=1E9ZsDDLhF28-5ryTsDZ9Lq--wEfo7Uyz" width="10"/> 
+ <img src="https://user-images.githubusercontent.com/104761039/240238249-88e23f19-241d-43b4-9a9e-b30c3a43d54b.jpg" width="150"/> 
 
 
  **UI Engineerr**
@@ -73,7 +73,7 @@ I am a good problem solver with out of the box ideas and have great communicatio
 ## Mekhail Muller
 ### u21632792
 
- <img src="https://drive.google.com/uc?export=view&id=1E9ZsDDLhF28-5ryTsDZ9Lq--wEfo7Uyz" width="10"/> 
+ <img src="https://user-images.githubusercontent.com/104761039/240236887-58c06488-369e-4f61-8b98-5b15dafc24ee.jpg" width="150"/> 
 
 
  **Database, Services and Integration Engineer and DevOps**
