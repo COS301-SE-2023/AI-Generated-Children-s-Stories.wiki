@@ -52,7 +52,7 @@ I am committed to continuing my professional development and staying up to date 
 
 
 
-## Ayaaz street
+## Ayaaz Street
 ### u20427248
 
  <img src="https://user-images.githubusercontent.com/104761039/240238249-88e23f19-241d-43b4-9a9e-b30c3a43d54b.jpg" width="150"/> 
