@@ -8,7 +8,7 @@ This page contains all versions of our documentation.
 * [Architectural Requirements v1](https://drive.google.com/file/d/1WwKkKfpMYFT7H76yGEy9_0zl6rYBsbTU/view?usp=sharing)
 * [Architectural Requirements v2](https://drive.google.com/file/d/1s0PyoWZ566SW7eHZCqhksQF7G_gsnhSr/view?usp=drive_link)
 * [User Manual v1](https://drive.google.com/file/d/1vzgYklUWRFu1TAToZHZkYPnlqE_84Ap2/view?usp=sharing)
-* [User Manual v2]()
+* [User Manual v2](https://drive.google.com/file/d/1PyBRy9Z7BcM91Nsl6QeyKJfBJdJadEqh/view?usp=sharing)
 * [Coding Standards v1](https://drive.google.com/file/d/1hVX1mXRAxJyoxxqk7SzZoVr2WexdqKnI/view?usp=sharing)
 * [Coding Standards v2](https://drive.google.com/file/d/1Fssa0K5I86Uj4cUt1jLymrqeKrXRq5DR/view?usp=sharing)
 * [Technical Installation Manual v1]()
