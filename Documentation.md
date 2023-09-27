@@ -15,7 +15,7 @@ This page contains all versions of our documentation.
 * [Coding Standards v2](https://drive.google.com/file/d/1Fssa0K5I86Uj4cUt1jLymrqeKrXRq5DR/view?usp=sharing)
 * [Coding Standards v3](https://drive.google.com/file/d/1lxASkp7_slnptIFbi7Ir-C5KxIQUDD5D/view?usp=drive_link)
 * [Technical Installation Manual v1](https://drive.google.com/file/d/1PwGeMTb6eXAsFvIsry6ufujjwtFjhliA/view?usp=drive_link)
-* [Technical Installation Manual v2](https://drive.google.com/file/d/165Wf1I96DseitY953g8GinFgfWqZuhrU/view?usp=drive_link)
+* [Technical Installation Manual v2](https://drive.google.com/file/d/1Zx5pzX2fDGjAhmKxmkEyl8NHfwOFpM2K/view?usp=drive_link)
 * [Testing Policy v1](https://drive.google.com/file/d/1xdTqp5y72RnoLj6BA2-wCZpdR5c1_Ee7/view?usp=drive_link)
 
 
