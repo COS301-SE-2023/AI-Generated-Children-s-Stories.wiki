@@ -44,7 +44,7 @@ Overall, I am a dynamic and passionate computer science professional with divers
 
 
 [![Image of Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/TashUni) 
-[![Image of LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile") ](https://www.linkedin.com/in/latasha-friend-0ba731218/)
+[![Image of LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile") ](https://www.linkedin.com/in/latasha-friend/)
 
 As a 3rd year computer science student, I have gained extensive knowledge and skills in various areas of the field. In addition to my expertise in design and quality assurance, I also have experience in programming languages such as Java, Python, JavaScript, and C++. My background in computer science has provided me with a solid foundation in logical problem-solving and attention to detail. I have also honed my ability to communicate complex technical information in a clear and concise manner, making it easier for others to understand. 
 Moreover, I have had the opportunity to work on a variety of projects and collaborate with diverse teams, which has further enhanced my teamwork and communication skills. Through these experiences, I have learned how to navigate different personalities and perspectives while still achieving common goals. 
