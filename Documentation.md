@@ -1,4 +1,3 @@
-# Documentation
 This page contains all versions of our documentation.
 
 ## Demo Documents
