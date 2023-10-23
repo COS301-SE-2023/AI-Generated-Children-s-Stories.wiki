@@ -1,0 +1,4 @@
+- A deployment of your system.
+- A tutorial for your system.
+- Instructions to download, install and use your project – for phone apps, this is important.
+- Instructions on how to participate in the development of your project.
