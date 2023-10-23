@@ -26,6 +26,7 @@
 
 [![Image of Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/ogb-Welsh) 
 [![Image of LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile") ](https://www.linkedin.com/in/oliver-welsh-951360206/)
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL?subject[Capstone Project-])
 
 I am a passionate and skilled computer science student who has a solid foundation in various technology fields. As the proud founder of DevStream Solutions, a successful company, I have gained extensive industry knowledge and project management skills. Being the head of development for numerous applications, websites, and databases has helped me refine my abilities in leading teams to deliver exceptional products.
 My passion for AI is evident in my vast knowledge of midJourney and other similar image generators, as well as the chat GPT language model. I have also completed machine learning courses by Andrew NG, which has given me a deeper understanding of the latest advancements in this field.
@@ -45,6 +46,7 @@ Overall, I am a dynamic and passionate computer science professional with divers
 
 [![Image of Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/TashUni) 
 [![Image of LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile") ](https://www.linkedin.com/in/latasha-friend/)
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lcf13902@gmail.com?subject[Capstone Project-])
 
 As a 3rd year computer science student, I have gained extensive knowledge and skills in various areas of the field. In addition to my expertise in design and quality assurance, I also have experience in programming languages such as Java, Python, JavaScript, and C++. My background in computer science has provided me with a solid foundation in logical problem-solving and attention to detail. I have also honed my ability to communicate complex technical information in a clear and concise manner, making it easier for others to understand. 
 Moreover, I have had the opportunity to work on a variety of projects and collaborate with diverse teams, which has further enhanced my teamwork and communication skills. Through these experiences, I have learned how to navigate different personalities and perspectives while still achieving common goals. 
@@ -64,6 +66,7 @@ I am committed to continuing my professional development and staying up to date 
 
 [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/AyaazStreet)
 [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile")](https://www.linkedin.com/in/ayaaz-street-36b4001aa/) 
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayaazstreet@gmail.com?subject[Capstone Project-])
 
 I am a final year Multimedia student aiming to further my degree in both Computer Science and Multimedia. This combination of study fields has given me knowledge of design principles, UX, UI, HCL, game development, and front-end development from my Multimedia degree, with the additional knowledge of design patterns, software architecture, AI, computer graphics, compiler construction, security, data structures and algorithms, and back-end development  including different types of database technologies (phpMyAdmin, ObjectDB, PostgresQL, BaseX, MongoDB, Neo4j, and WEKA). 
 My expertise lies within responsive web design, user friendly design and front-end development however, my ultimate goal is to learn any and all aspects there is to software development. I have experience in the following programming languages: Java; C++; Javascript (different frameworks React, Angular, etc.); Python (Recently began using). I also have experience in using adobe creative cloud applications for asset creation like wireframes, mockups, icons, logos, and animations.
@@ -100,6 +103,7 @@ I have also worked collaboratively on large projects using Git and Github, which
 
 [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/thomasisebeck)
 [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile")](https://www.linkedin.com/in/thomas-isebeck-14a632272/) 
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL?subject[Capstone Project-])
 
 I am studying multimedia, and am currently in my third year. I am very proficient in web technologies as well as C++ and Java. I have experience with building social media web-apps. The web-based languages I know are JavaScript, Typescript, Python, PHP, HTML, CSS, and Sass. Along with this, I have worked extensively in React and can also build responsive websites using Angular, or Vue. 
 I have worked on many collaborative projects, which involved using Git and Github, and know how to create documentation and UML diagrams using tools like Lucid Chart and Visual Paradigm. 
