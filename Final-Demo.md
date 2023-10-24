@@ -1,5 +1,5 @@
 # Full Demonstration
-We have compiled a through video that demonstrates our full system. From the mobile application to the story generation backend. Please view our video [here](https://www.fullstackfox.co.za), we hope you enjoy!
+We have compiled a through video that demonstrates our full system. From the mobile application to the story generation backend. Please view our video [here](INSERT_DEMO_LINK_HERE), we hope you enjoy!
 
 # Slideshow
 We have put together a slideshow to give viewers a broad overview of our product. You can view the slideshow [here](https://www.canva.com/design/DAFyFOCN41Q/Pc61H0BAyfX1MsNB7WdxTA/view?utm_content=DAFyFOCN41Q&utm_campaign=designshare&utm_medium=link&utm_source=editor#25), or access a pdf of the slides [here](https://drive.google.com/file/d/1Pma8XR7_k35Hsy1I5ko5k1FAwVxOrla3/view?usp=sharing).
