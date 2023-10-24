@@ -1,13 +1,13 @@
 # Tutorial
-
+Below is a quick walk through of the application, for a more in depth guide, click [here](https://fullstackfox.co.za/help/).
 ## Sign Up
-* Have a Google account.
-* Tap "Get started with...".
-* Find Terms and Privacy links.
-* Reach the home page.
+Have a Google account.
+Tap "Get started with...".
+Find Terms and Privacy links.
+Reach the home page.
 ## Home
-- New story suggestion.
-- Use "View" to preview.
+New story suggestion.
+Use "View" to preview.
 ## Explore
 Browse all books.
 Double tap to like.
