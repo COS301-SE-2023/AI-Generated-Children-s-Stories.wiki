@@ -26,7 +26,7 @@
 
 [![Image of Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/ogb-Welsh) 
 [![Image of LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile") ](https://www.linkedin.com/in/oliver-welsh-951360206/)
-[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL?subject[CapstoneProject-])
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ogbwelsh@gmail.com?subject[CapstoneProject-])
 
 I am a passionate and skilled computer science student who has a solid foundation in various technology fields. As the proud founder of DevStream Solutions, a successful company, I have gained extensive industry knowledge and project management skills. Being the head of development for numerous applications, websites, and databases has helped me refine my abilities in leading teams to deliver exceptional products.
 My passion for AI is evident in my vast knowledge of midJourney and other similar image generators, as well as the chat GPT language model. I have also completed machine learning courses by Andrew NG, which has given me a deeper understanding of the latest advancements in this field.
