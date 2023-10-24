@@ -12,7 +12,7 @@ This page contains all versions of our documentation.
 
 * [User Manual v1](https://drive.google.com/file/d/1vzgYklUWRFu1TAToZHZkYPnlqE_84Ap2/view?usp=sharing)
 * [User Manual v2](https://drive.google.com/file/d/1PyBRy9Z7BcM91Nsl6QeyKJfBJdJadEqh/view?usp=sharing)
-* [User Manual v3](https://drive.google.com/file/d/1AvWpJBUiKM9IrK5EMko2A7Q6IKJb1orP/view?usp=drive_link)
+* [User Manual v3](https://drive.google.com/file/d/1dSMHtmRMmJmYnC7ZAgZvqRtoCoTzeXyo/view?usp=drive_link)
 
 * [Coding Standards v1](https://drive.google.com/file/d/1hVX1mXRAxJyoxxqk7SzZoVr2WexdqKnI/view?usp=sharing)
 * [Coding Standards v2](https://drive.google.com/file/d/1Fssa0K5I86Uj4cUt1jLymrqeKrXRq5DR/view?usp=sharing)
