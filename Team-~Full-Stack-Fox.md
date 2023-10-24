@@ -103,7 +103,7 @@ I have also worked collaboratively on large projects using Git and Github, which
 
 [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/thomasisebeck)
 [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile")](https://www.linkedin.com/in/thomas-isebeck-14a632272/) 
-[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL?subject[CapstoneProject-])
+[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thomasisebeck@gmail.com?subject[CapstoneProject-])
 
 I am studying multimedia, and am currently in my third year. I am very proficient in web technologies as well as C++ and Java. I have experience with building social media web-apps. The web-based languages I know are JavaScript, Typescript, Python, PHP, HTML, CSS, and Sass. Along with this, I have worked extensively in React and can also build responsive websites using Angular, or Vue. 
 I have worked on many collaborative projects, which involved using Git and Github, and know how to create documentation and UML diagrams using tools like Lucid Chart and Visual Paradigm. 
