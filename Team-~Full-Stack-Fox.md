@@ -113,7 +113,7 @@ I have good written communication skills, which includes communicating formally 
 # Stakeholders
 
 <img alt="Full-Stack Fox Logo" src="https://user-images.githubusercontent.com/104761039/239758609-7197229c-51f3-4ec6-b40c-424d05242d90.png" height="200">
-<img alt="DVT Logo" src="https://user-images.githubusercontent.com/104761039/239758610-a30b09db-c02b-400e-bc2d-4f3567efa24b.png" height="200">
+<img alt="DVT Logo" src="https://user-images.githubusercontent.com/104761039/239758610-a30b09db-c02b-400e-bc2d-4f3567efa24b.png" height="150">
 <img alt="University of Pretoria Logo" src="https://user-images.githubusercontent.com/104761039/239758611-3026ec48-6269-4dbb-8764-95351bef0522.png" height="150">
 
 
