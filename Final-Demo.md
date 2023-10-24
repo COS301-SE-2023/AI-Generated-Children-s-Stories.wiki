@@ -1,5 +1,5 @@
 # Full Demonstration
-We have compiled a through demonstration of our full system. It has been split into two videos. The first is the AI Story Generator Application which can be found [here](). The second video walks through our mobile application which can be found [here](INSERT_DEMO_LINK_HERE)
+We have compiled a through demonstration of our full system. It has been split into two videos. The first is the AI Story Generator Application which can be found [here](https://youtu.be/ZtIGOlooaIA). The second video walks through our mobile application which can be found [here](INSERT_DEMO_LINK_HERE)
 
 # Slideshow
 We have put together a slideshow to give viewers a broad overview of our product. You can view the slideshow [here](https://www.canva.com/design/DAFyFOCN41Q/Pc61H0BAyfX1MsNB7WdxTA/view?utm_content=DAFyFOCN41Q&utm_campaign=designshare&utm_medium=link&utm_source=editor#25), or access a pdf of the slides [here](https://drive.google.com/file/d/1Pma8XR7_k35Hsy1I5ko5k1FAwVxOrla3/view?usp=sharing).
