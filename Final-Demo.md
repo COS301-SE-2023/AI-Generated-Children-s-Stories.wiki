@@ -1,5 +1,5 @@
 # Full Demonstration
-We have compiled a through video that demonstrates our full system. From the mobile application to the story generation backend. Please view our video [here](INSERT_DEMO_LINK_HERE), we hope you enjoy!
+We have compiled a through demonstration of our full system. It has been split into two videos. The first is the AI Story Generator Application which can be found [here](). The second video walks through our mobile application which can be found [here](INSERT_DEMO_LINK_HERE)
 
 # Slideshow
 We have put together a slideshow to give viewers a broad overview of our product. You can view the slideshow [here](https://www.canva.com/design/DAFyFOCN41Q/Pc61H0BAyfX1MsNB7WdxTA/view?utm_content=DAFyFOCN41Q&utm_campaign=designshare&utm_medium=link&utm_source=editor#25), or access a pdf of the slides [here](https://drive.google.com/file/d/1Pma8XR7_k35Hsy1I5ko5k1FAwVxOrla3/view?usp=sharing).
@@ -20,3 +20,5 @@ Research into potential risks, such as scope creep, resource constraints, techni
 The adoption of a Continuous Deployment with Monorepo and Gitflow model was informed by research into best practices for software development and deployment. This approach was chosen to facilitate seamless integration, testing, and deployment of updates, ensuring a consistent user experience.
 
 In summary, the research conducted throughout the project lifecycle played a pivotal role in shaping the application's design, functionality, and overall strategy. This research-driven approach not only validated key decisions but also ensured that the final product was tailored to the specific needs and expectations of its intended users.
+
+This information was gathered to complete our initial project planning document which can be viewed [here](https://drive.google.com/file/d/17HEJoLfwVy6ni27VeRTFfL9U6-tj16lW/view?usp=sharing) as well as our System Requirements Specification document which can be viewed [here](https://drive.google.com/file/d/12AfKIVowFD9UwoozVBQG7AYY3qo1p0PP/view?usp=sharing).
