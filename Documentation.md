@@ -36,4 +36,4 @@ This page contains all versions of our documentation.
 * [Demo 4 - Slides](https://docs.google.com/presentation/d/17pyzHC-sdh-I_6jcll1TW2g4MzDl0nKL/edit?usp=sharing&ouid=106150513866480411368&rtpof=true&sd=true)
 * [Demo 4.1 - Slides](https://drive.google.com/file/d/1OneGBnGwqm2BH7wwzg_0z70Nb8lyw2bK/view?usp=share_link)
 * [Demo 4 - Files](https://drive.google.com/drive/folders/1ky9FmCz4dKsKDpdhzXzZVQVAiHJ-V0Dq?usp=sharing)
-* [Project Day - Files](https://drive.google.com/drive/folders/1XCS90iVdaJOithNmk0KeiUBbHm3gEOtn?usp=share_link)
+* [Project Day - Files](https://drive.google.com/drive/folders/1XCS90iVdaJOithNmk0KeiUBbHm3gEOtn?usp=sharing)
