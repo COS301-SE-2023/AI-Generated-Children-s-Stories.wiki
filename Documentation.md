@@ -23,6 +23,7 @@ This page contains all versions of our documentation.
 
 * [Testing Policy v1](https://drive.google.com/file/d/1xdTqp5y72RnoLj6BA2-wCZpdR5c1_Ee7/view?usp=drive_link)
 * [Testing Policy v2](https://drive.google.com/file/d/1hFFwyRzCTRKWfXaDmyI_FB9O3ZtNqYGC/view?usp=sharing)
+* [Testing Policy v3](https://drive.google.com/file/d/1zHHwg4FeHpO4FP46XXSzxeOK_b0EQu9Q/view?usp=sharing)
 
 
 ## Demo Sources
