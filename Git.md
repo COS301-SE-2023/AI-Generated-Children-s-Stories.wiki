@@ -50,4 +50,4 @@ into main, this can be done by using the following commands:
 
 [![Closed Issues](https://img.shields.io/github/issues-closed/COS301-SE-2023/AI-Generated-Children-s-Stories.svg?style=flat-square)](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/issues?q=is%3Aissue+is%3Aclosed)
 
-![Testing](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/actions/workflows/main.yaml/badge.svg)
+[![Tests](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/actions/workflows/main.yml/badge.svg)](https://github.com/COS301-SE-2023/AI-Generated-Children-s-Stories/actions/workflows/main.yml)
